@@ -1,8 +1,8 @@
-# 찰칵 명함 — 개인정보처리방침
+# 찰칵 연락처 — 개인정보처리방침
 
-Android 앱 **찰칵 명함**의 개인정보처리방침을 GitHub Pages로 공개하기 위한 저장소입니다.
+Android 앱 **찰칵 연락처**의 개인정보처리방침을 GitHub Pages로 공개하기 위한 저장소입니다.
 
-- 공개 URL: https://callistar755.github.io/chalcak-privacy/
+- 공개 URL: <https://callistar755.github.io/chalcak-privacy/>
 - 이 URL은 Google Play Console → 앱 콘텐츠 → 개인정보처리방침 항목에 등록됩니다.
 
 ## 이 저장소에 대해
