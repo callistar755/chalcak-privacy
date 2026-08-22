@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>찰칵 연락처 개인정보처리방침</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5c5c5c;
+    --line: #e2e2e2;
+    --accent: #1a5fb4;
+    --box-bg: #f6f8fa;
+    --warn-bg: #fff8e6;
+    --warn-line: #e0b000;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --fg: #e6e6e6;
+      --muted: #a0a0a0;
+      --line: #30343b;
+      --accent: #78aeff;
+      --box-bg: #1e2126;
+      --warn-bg: #2a2415;
+      --warn-line: #b08900;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 5rem;
+    max-width: 44rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo",
+                 "Malgun Gothic", "Noto Sans KR", sans-serif;
+    line-height: 1.75;
+    font-size: 16px;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 .5rem; }
+  h2 {
+    font-size: 1.2rem; margin: 2.75rem 0 .75rem;
+    padding-bottom: .4rem; border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 1rem; margin: 1.75rem 0 .5rem; }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.3rem; }
+  a { color: var(--accent); }
+  code {
+    background: var(--box-bg); border: 1px solid var(--line);
+    border-radius: 4px; padding: .1em .35em; font-size: .9em;
+  }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .lead {
+    background: var(--box-bg); border: 1px solid var(--line);
+    border-radius: 8px; padding: 1rem 1.25rem; margin: 1.5rem 0;
+  }
+  .warn {
+    background: var(--warn-bg); border-left: 4px solid var(--warn-line);
+    border-radius: 0 6px 6px 0; padding: 1rem 1.25rem; margin: 1.25rem 0;
+  }
+  .tablewrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 32rem; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+  th { background: var(--box-bg); font-weight: 600; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+
+<h1>찰칵 연락처 개인정보처리방침</h1>
+<p class="meta">
+  앱 이름: 찰칵 연락처 · 패키지명: <code>com.chalcak.chalcak_contact</code><br>
+  시행일: 2026-08-22 · 최종 수정일: 2026-08-22
+</p>
+
+<div class="lead">
+  <strong>요약</strong>
+  <ul>
+    <li>이 앱에는 <strong>개발자가 운영하는 서버가 없습니다.</strong> 개발자는 이용자의 어떤 정보도 수집·보관하지 않습니다.</li>
+    <li>촬영한 명함 이미지는 <strong>이용자 본인의 API 키로 Google Gemini API에 직접 전송</strong>되어 글자를 읽는 데만 쓰입니다.</li>
+    <li>읽어낸 연락처 정보는 <strong>이용자 기기의 주소록에만</strong> 저장됩니다.</li>
+    <li>이용자가 입력한 API 키는 <strong>기기에 암호화되어 저장</strong>되며 개발자에게 전송되지 않습니다.</li>
+  </ul>
+</div>
+
+<h2>1. 이 방침의 적용 범위</h2>
+<p>
+  이 방침은 안드로이드 앱 <strong>「찰칵 연락처」</strong>(이하 "본 앱")에 적용됩니다.
+  본 앱은 명함 사진에서 이름·회사·전화번호 등을 읽어내 이용자의 기기 주소록에 저장하는 도구입니다.
+</p>
+
+<h2>2. 개발자가 수집하는 정보 — 없음</h2>
+<p>
+  본 앱은 <strong>자체 서버, 데이터베이스, 분석 도구(Analytics), 광고 SDK, 크래시 리포팅을 일절 사용하지 않습니다.</strong>
+  따라서 개발자는 이용자의 개인정보를 수집하거나 보관하지 않으며, 이용자를 식별할 수 있는 어떠한 정보도 전달받지 않습니다.
+</p>
+
+<h2>3. 기기에서 처리되는 정보</h2>
+<div class="tablewrap">
+<table>
+  <thead>
+    <tr><th>항목</th><th>처리 목적</th><th>보관 위치 / 기간</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>명함 이미지<br>(카메라 촬영 또는 갤러리 선택)</td>
+      <td>이미지 속 문자 인식(Google Gemini API로 전송)</td>
+      <td>전송 후 앱은 이미지를 별도로 저장하지 않습니다. 촬영/선택 과정에서 운영체제가 만든 임시 파일은 앱 캐시에 남을 수 있으며, 앱 삭제 또는 캐시 삭제 시 함께 제거됩니다.</td>
+    </tr>
+    <tr>
+      <td>추출된 연락처 정보<br>(이름, 회사, 직함, 부서, 전화번호, 이메일, 웹사이트, 주소, 메모)</td>
+      <td>이용자가 확인·수정한 뒤 주소록에 저장</td>
+      <td>이용자 기기의 주소록. 저장 이후에는 안드로이드 주소록 앱이 관리하며, 이용자가 직접 삭제할 수 있습니다.</td>
+    </tr>
+    <tr>
+      <td>Gemini API 키<br>(이용자가 직접 발급·입력)</td>
+      <td>Google Gemini API 호출 시 인증</td>
+      <td>기기 내부에 암호화 저장(안드로이드 <code>EncryptedSharedPreferences</code>). 다른 앱은 읽을 수 없습니다. 앱 설정에서 언제든 삭제할 수 있고, 앱 삭제 시에도 제거됩니다. <strong>Google 외의 어떤 곳으로도 전송되지 않습니다.</strong></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<h3>주소록 접근 권한에 대한 설명</h3>
+<p>
+  본 앱은 연락처 <strong>읽기·쓰기 권한</strong>을 요청합니다. 쓰기 권한은 새 연락처를 저장하기 위해,
+  읽기 권한은 <strong>방금 저장한 연락처가 제대로 기록되었는지 확인(되읽기)하기 위해</strong> 안드로이드가 함께 요구하는 것입니다.
+  본 앱은 <strong>이용자의 기존 주소록을 조회·수집·전송하지 않으며</strong>, 기존 연락처를 수정하거나 삭제하지도 않습니다.
+</p>
+
+<h2>4. 제3자 서비스 — Google Gemini API</h2>
+<p>
+  문자 인식을 위해 명함 이미지가 Google의 Gemini API
+  (<code>generativelanguage.googleapis.com</code>)로 <strong>HTTPS 암호화 통신</strong>을 통해 전송됩니다.
+  이 요청은 <strong>이용자가 직접 발급한 본인의 API 키</strong>로 이루어지므로,
+  Google과의 관계에서 해당 이용은 <strong>이용자 본인의 계정 아래에서</strong> 이루어집니다.
+</p>
+<p>전송되는 것: <strong>명함 이미지와 추출 지시문뿐입니다.</strong> 이용자의 주소록, 기기 식별자, 위치정보 등은 전송되지 않습니다.</p>
+
+<div class="warn">
+  <strong>⚠️ 무료 등급(Free tier) API 키 이용 시 반드시 확인하세요</strong>
+  <p style="margin-bottom:0">
+    Google은 <strong>무료 등급</strong>으로 Gemini API를 이용할 경우, 전송된 콘텐츠(본 앱에서는 명함 이미지와 그 인식 결과)를
+    <strong>서비스 품질 개선 및 모델 학습 목적으로 사람의 검토를 포함해 활용할 수 있다</strong>고 안내하고 있습니다.
+    유료 등급에서는 이러한 학습 활용이 이루어지지 않습니다.
+    타인의 명함처럼 민감할 수 있는 정보를 다루신다면, <strong>유료 등급 키 사용</strong>을 검토하시거나
+    아래 Google 문서에서 최신 정책을 직접 확인하신 뒤 이용해 주시기 바랍니다.
+  </p>
+</div>
+
+<ul>
+  <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+  <li>Gemini API 추가 약관: <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/terms</a></li>
+</ul>
+
+<p>
+  Google에 전송된 데이터의 처리·보관·삭제는 위 Google 정책을 따릅니다.
+  개발자는 해당 데이터에 접근할 수 없으며 통제 권한도 없습니다.
+</p>
+
+<h2>5. 이용자의 권리와 삭제 방법</h2>
+<p>개발자가 보관하는 정보가 없으므로, 모든 데이터는 이용자가 기기에서 직접 통제·삭제할 수 있습니다.</p>
+<ul>
+  <li><strong>저장된 연락처 삭제</strong> — 기기의 주소록(연락처) 앱에서 해당 항목을 삭제합니다.</li>
+  <li><strong>API 키 삭제</strong> — 본 앱의 설정(⚙️) 화면에서 키를 삭제합니다. 또는 Google AI Studio에서 해당 키를 폐기할 수 있습니다.</li>
+  <li><strong>임시 이미지 파일 삭제</strong> — 안드로이드 설정 → 애플리케이션 → 찰칵 연락처 → 저장공간 → 캐시 삭제.</li>
+  <li><strong>전체 삭제</strong> — 앱을 삭제하면 앱이 기기에 저장한 API 키와 캐시가 모두 제거됩니다. (이미 주소록에 저장된 연락처는 주소록에 그대로 남으며, 필요 시 직접 삭제하십시오.)</li>
+  <li><strong>Google에 전송된 데이터</strong> — 이용자 본인의 Google 계정 및 API 키에 연결된 데이터이므로, Google AI Studio / Google 계정에서 확인·요청하실 수 있습니다.</li>
+</ul>
+
+<h2>6. 앱이 사용하는 권한</h2>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>권한</th><th>사용 이유</th></tr></thead>
+  <tbody>
+    <tr><td><code>CAMERA</code> / 사진·미디어 접근</td><td>명함을 촬영하거나 갤러리에서 명함 사진을 선택하기 위함</td></tr>
+    <tr><td><code>READ_CONTACTS</code></td><td>저장한 연락처가 정상 기록되었는지 확인(되읽기)하기 위함</td></tr>
+    <tr><td><code>WRITE_CONTACTS</code></td><td>추출한 명함 정보를 기기 주소록에 저장하기 위함</td></tr>
+    <tr><td><code>INTERNET</code></td><td>명함 이미지를 Google Gemini API로 전송해 문자를 인식하기 위함</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>7. 아동의 개인정보</h2>
+<p>
+  본 앱은 업무용 명함 관리 도구로, <strong>만 14세 미만 아동을 대상으로 하지 않으며</strong>
+  아동의 개인정보를 의도적으로 수집하지 않습니다.
+</p>
+
+<h2>8. 안전성 확보 조치</h2>
+<ul>
+  <li>모든 외부 통신은 <strong>HTTPS(TLS)</strong>로 암호화됩니다.</li>
+  <li>API 키는 안드로이드 키스토어 기반 <strong>암호화 저장소</strong>에 보관되어 다른 앱이 접근할 수 없습니다.</li>
+  <li>개발자 서버가 존재하지 않아 <strong>서버 측 유출 위험이 구조적으로 없습니다.</strong></li>
+</ul>
+
+<h2>9. 방침의 변경</h2>
+<p>
+  법령이나 앱 기능 변경에 따라 이 방침이 수정될 수 있습니다.
+  중요한 변경이 있을 경우 앱 업데이트 안내 또는 이 페이지를 통해 공지하며,
+  수정된 방침은 이 페이지에 게시된 시점부터 적용됩니다.
+</p>
+
+<h2>10. 문의처</h2>
+<p>
+  개인정보 처리에 관한 문의는 아래로 연락해 주십시오.<br>
+  이메일: <strong><a href="mailto:chalcak.app@gmail.com">chalcak.app@gmail.com</a></strong>
+</p>
+
+<footer>
+  © 2026 찰칵 연락처 · 최종 수정일 2026-08-22
+</footer>
+
+</body>
+</html>
